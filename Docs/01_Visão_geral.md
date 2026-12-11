@@ -20,11 +20,11 @@ Desenvolver uma plataforma na qual cada estabelecimento tenha sua própria pági
 
 O cliente poderá consultar os produtos, montar um carrinho e realizar seu pedido diretamente pela página do estabelecimento.
 
-O comerciante poderá administrar produtos, estoque e pedidos por meio de um painel de controle.
+O comerciante poderá administrar produtos, estoque e pedidos por meio de um painel de controle. Também tendo acesso a uma funcionalidade que mostrará a ordem das comandas feitas pelos clientes.
 
 ## 4. Público-alvo
 
-Pequenos estabelecimentos comerciais, inicialmente com foco em negócios que recebem pedidos diretamente dos consumidores.
+Pequenos estabelecimentos comerciais principalmente localizado em regiões do interior, inicialmente com foco em negócios que recebem pedidos diretamente dos consumidores.
 
 Exemplos:
 - Lanchonetes.
@@ -53,7 +53,7 @@ A primeira versão deverá contemplar:
 - Cadastro de clientes.
 - Finalização de pedidos.
 - Escolha entre entrega e retirada.
-- Registro da forma de pagamento.
+- Registro da forma de pagamento (apenas como informação na comanda, dado o público alvo do nosso público alvo não vamos obrigar na primeira versão o pagamento online).
 - Painel de gerenciamento de comandas.
 - Histórico de pedidos.
 
