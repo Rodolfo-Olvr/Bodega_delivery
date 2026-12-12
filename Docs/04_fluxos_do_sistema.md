@@ -1,4 +1,4 @@
-# 04. Fluxos do sistema
+#Fluxos do sistema
 
 Este documento descreve os principais fluxos de utilização da plataforma, apresentando as ações realizadas pelos diferentes usuários e as respostas esperadas do sistema.
 
