@@ -1,4 +1,4 @@
-# 03. Regras de negócio
+# Regras de negócio
 
 Este documento define as regras que determinam o funcionamento da plataforma, incluindo gerenciamento de pedidos, controle de estoque, clientes, estabelecimentos e notificações.
 
