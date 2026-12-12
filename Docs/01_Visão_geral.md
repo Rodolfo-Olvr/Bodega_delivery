@@ -1,8 +1,8 @@
-# Buxin Pedidos — Visão Geral
+# Visão Geral
 
-## 1. Sobre o projeto:
+## 1. Sobre o sistema:
 
-O Buxin Pedidos é uma plataforma gratuita de pedidos online com cardápio digital desenvolvida para pequenos estabelecimentos comerciais.
+O projeto é uma plataforma gratuita de pedidos online com cardápio digital desenvolvida para pequenos estabelecimentos comerciais.
 
 A proposta é oferecer uma ferramenta simples para que comerciantes possam disponibilizar seus produtos na internet, receber pedidos e administrar suas operações em um único ambiente.
 
